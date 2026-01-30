@@ -1,0 +1,10 @@
+# robots.txt for LaptopFinderAI.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://laptopfinderai.com/sitemap.xml
+
+# Crawl-delay (optional, helps with server load)
+Crawl-delay: 1
