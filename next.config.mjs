@@ -8,7 +8,7 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // Redirect all keyword variations to canonical URL
+      // Student laptop redirects
       {
         source: '/best-laptop-for-students',
         destination: '/laptops-for-students',
@@ -52,6 +52,37 @@ const nextConfig = {
       {
         source: '/best-laptop-for-college-students',
         destination: '/laptops-for-students',
+        permanent: true,
+      },
+      // Gaming laptop redirects
+      {
+        source: '/best-gaming-laptop',
+        destination: '/laptops-for-gaming',
+        permanent: true,
+      },
+      {
+        source: '/good-gaming-laptops',
+        destination: '/laptops-for-gaming',
+        permanent: true,
+      },
+      {
+        source: '/best-gaming-notebook',
+        destination: '/laptops-for-gaming',
+        permanent: true,
+      },
+      {
+        source: '/gaming-computer-laptop',
+        destination: '/laptops-for-gaming',
+        permanent: true,
+      },
+      {
+        source: '/laptop-for-gaming',
+        destination: '/laptops-for-gaming',
+        permanent: true,
+      },
+      {
+        source: '/gaming-laptop-deals',
+        destination: '/laptops-for-gaming',
         permanent: true,
       },
     ]

@@ -20,7 +20,7 @@ const categories = [
     title: 'Gaming',
     description: 'High-performance gaming laptops for enthusiasts and competitive players',
     href: '/laptops-for-gaming',
-    badge: 'Coming Soon',
+    badge: 'New',
     color: 'text-accent',
   },
   {
