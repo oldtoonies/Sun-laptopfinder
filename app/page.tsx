@@ -69,10 +69,12 @@ export default function HomePage() {
                     Find Student Laptops
                   </Button>
                 </Link>
-                <Button size="lg" variant="outline">
-                  Explore All Categories
-                  <ArrowRight className="h-5 w-5 ml-2" />
-                </Button>
+                <Link href="/laptops">
+                  <Button size="lg" variant="outline">
+                    Browse All Laptops
+                    <ArrowRight className="h-5 w-5 ml-2" />
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
