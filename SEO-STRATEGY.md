@@ -34,7 +34,7 @@ The canonical page targets these keyword variations naturally within the content
 
 All keyword variation URLs redirect to the canonical page with **301 permanent redirects**:
 
-```
+\`\`\`
 /best-laptop-for-students → /laptops-for-students
 /good-laptops-for-students → /laptops-for-students
 /top-rated-laptops-for-students → /laptops-for-students
@@ -44,13 +44,13 @@ All keyword variation URLs redirect to the canonical page with **301 permanent r
 /laptops-for-college → /laptops-for-students
 /best-laptop-for-college → /laptops-for-students
 /best-laptop-for-college-students → /laptops-for-students
-```
+\`\`\`
 
 ### Implementation
 
 Redirects are configured in `/next.config.mjs`:
 
-```javascript
+\`\`\`javascript
 async redirects() {
   return [
     {
@@ -61,7 +61,7 @@ async redirects() {
     // ... additional redirects
   ]
 }
-```
+\`\`\`
 
 ---
 
@@ -71,11 +71,11 @@ async redirects() {
 
 The page includes a canonical link in metadata:
 
-```typescript
+\`\`\`typescript
 alternates: {
   canonical: 'https://laptopfinderai.com/laptops-for-students',
 }
-```
+\`\`\`
 
 This tells search engines that THIS is the authoritative version.
 
@@ -160,13 +160,13 @@ Keywords appear naturally in:
 
 The page includes strategic internal links:
 
-```typescript
+\`\`\`typescript
 // Links to specialized pages
 /laptops-for-it-students (for STEM students)
 /laptops-for-gaming
 /laptops-for-business
 /budget-laptops
-```
+\`\`\`
 
 This helps:
 - Distribute page authority
@@ -197,12 +197,12 @@ Dynamic sitemap includes:
 
 ### Robots.txt (`/public/robots.txt`)
 
-```
+\`\`\`
 User-agent: *
 Allow: /
 Sitemap: https://laptopfinderai.com/sitemap.xml
 Crawl-delay: 1
-```
+\`\`\`
 
 ### Open Graph Tags
 

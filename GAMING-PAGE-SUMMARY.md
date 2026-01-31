@@ -270,7 +270,7 @@ All icons from lucide-react:
 - All from globals.css design system
 
 ## File Structure
-```
+\`\`\`
 /app
   /laptops-for-gaming
     page.tsx (server component with metadata)
@@ -278,7 +278,7 @@ All icons from lucide-react:
   page.tsx (updated homepage)
   sitemap.ts (includes gaming page)
 /next.config.mjs (added gaming redirects)
-```
+\`\`\`
 
 ## Performance Considerations
 - Lazy image loading with Next.js Image

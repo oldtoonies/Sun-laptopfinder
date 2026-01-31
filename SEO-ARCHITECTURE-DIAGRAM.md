@@ -2,7 +2,7 @@
 
 ## Canonical URL Strategy Visualization
 
-```
+\`\`\`
 ┌─────────────────────────────────────────────────────────────────┐
 │                      LaptopFinderAI.com                          │
 │                         Homepage (/)                              │
@@ -51,13 +51,13 @@
 │ /best-laptop-for-     │
 │  college-students ──→ │
 └───────────────────────┘
-```
+\`\`\`
 
 ---
 
 ## Traffic Flow Visualization
 
-```
+\`\`\`
 ┌──────────────────────────────────────────────────────────────────┐
 │                      SEARCH ENGINES                               │
 │   Google, Bing, DuckDuckGo, etc.                                 │
@@ -100,7 +100,7 @@
 │                                                                   │
 │  Result: User finds everything they need in one place            │
 └──────────────────────────────────────────────────────────────────┘
-```
+\`\`\`
 
 ---
 
@@ -108,7 +108,7 @@
 
 ### ❌ OLD APPROACH (Multiple Pages - BAD)
 
-```
+\`\`\`
                     Search Engine
                          │
          ┌───────────────┼───────────────┐
@@ -125,7 +125,7 @@
            Duplicate content penalty risk
            Confuses search engines
            Which page should rank?
-```
+\`\`\`
 
 **Total:** 45 backlinks, 105 shares **SPLIT** across 3 pages
 **Result:** Each page has weak authority, none rank well
@@ -134,7 +134,7 @@
 
 ### ✅ NEW APPROACH (Canonical Page - GOOD)
 
-```
+\`\`\`
                     Search Engine
                          │
                          │
@@ -158,7 +158,7 @@ Unified signals    Strong social      Clear ranking
       No duplicate content issues
       Search engines know exactly
       which page should rank #1
-```
+\`\`\`
 
 **Total:** 45 backlinks, 105 shares **UNIFIED** on 1 page
 **Result:** Strong page authority, ranks high for ALL keywords
@@ -167,7 +167,7 @@ Unified signals    Strong social      Clear ranking
 
 ## Content Organization Structure
 
-```
+\`\`\`
 /laptops-for-students (Canonical)
 │
 ├── 📍 Hero Section
@@ -224,13 +224,13 @@ Unified signals    Strong social      Clear ranking
     ├── H2: "Explore More Laptop Guides"
     ├── Internal links to specialized pages
     └── Topic cluster connection
-```
+\`\`\`
 
 ---
 
 ## Redirect Flow Diagram
 
-```
+\`\`\`
 User enters any of these URLs:
 │
 ├─ /best-laptop-for-students ────────┐
@@ -251,7 +251,7 @@ User enters any of these URLs:
                          User sees content
                          Search engine indexes
                          canonical version only
-```
+\`\`\`
 
 **What happens:**
 1. User/bot hits old URL
@@ -273,7 +273,7 @@ User enters any of these URLs:
 
 ### What Google Sees:
 
-```
+\`\`\`
 ┌────────────────────────────────────────────────────────────┐
 │  CRAWLING LAPTOPFINDERAI.COM                               │
 └────────────────────────────────────────────────────────────┘
@@ -307,13 +307,13 @@ User enters any of these URLs:
 │                                                            │
 │  Result: Clean, clear, authoritative                      │
 └────────────────────────────────────────────────────────────┘
-```
+\`\`\`
 
 ---
 
 ## Hub and Spoke Model
 
-```
+\`\`\`
                     Homepage
                         │
                         │
@@ -332,7 +332,7 @@ User enters any of these URLs:
 
     More specific          More specific    More specific
     Higher intent          Price-focused    Related
-```
+\`\`\`
 
 **Strategy:**
 - **Hub** = Broad topic, high search volume
@@ -345,7 +345,7 @@ User enters any of these URLs:
 
 ## Keyword Mapping
 
-```
+\`\`\`
 ┌───────────────────────────────────────────────────────────────┐
 │  SEARCH QUERY                         PAGE IT MAPS TO          │
 ├───────────────────────────────────────────────────────────────┤
@@ -369,13 +369,13 @@ User enters any of these URLs:
         ONE page targets MULTIPLE related keywords
         Avoids keyword cannibalization
         Clear search intent mapping
-```
+\`\`\`
 
 ---
 
 ## SEO Authority Signals
 
-```
+\`\`\`
                     /laptops-for-students
                       (Canonical Page)
                             │
@@ -396,13 +396,13 @@ User enters any of these URLs:
                       HIGH RANKINGS
                    All Signals Aligned
                 Strong Authority Signal
-```
+\`\`\`
 
 ---
 
 ## Summary Flowchart
 
-```
+\`\`\`
 ┌──────────────────────────┐
 │  OLD APPROACH            │
 │  Multiple Keyword Pages  │
@@ -431,7 +431,7 @@ User enters any of these URLs:
                 ▼
         ✅ Strong SEO Results
            Ranks for ALL keywords
-```
+\`\`\`
 
 ---
 

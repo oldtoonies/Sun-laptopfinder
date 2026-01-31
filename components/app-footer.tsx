@@ -1,4 +1,4 @@
-import { Cookie } from 'lucide-react'
+import { Cookie, Sparkles, Laptop } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 
@@ -16,6 +16,27 @@ export function AppFooter() {
     <footer className="bg-primary text-primary-foreground mt-auto">
       <div className="container mx-auto px-4 py-12">
         <div className="max-w-4xl mx-auto text-center">
+          {/* AI Finder CTA */}
+          <div className="mb-10 pb-8 border-b border-primary-foreground/20">
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <Laptop className="h-6 w-6 text-accent" />
+              <h3 className="text-xl font-bold">Find Your Perfect Laptop</h3>
+            </div>
+            <p className="text-primary-foreground/80 mb-6 max-w-2xl mx-auto">
+              Use our AI-powered search to discover the best laptop tailored to your specific needs, budget, and preferences.
+            </p>
+            <Button 
+              asChild
+              size="lg"
+              className="bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg hover:shadow-[var(--shadow-glow)] transition-all"
+            >
+              <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
+                <Sparkles className="h-5 w-5 mr-2" />
+                Find Laptop with AI
+              </a>
+            </Button>
+          </div>
+
           {/* Navigation Links */}
           <nav className="flex flex-wrap justify-center gap-6 mb-8">
             {categories.map((item) => (

@@ -1,10 +1,37 @@
 # robots.txt for LaptopFinderAI.com
+# Last updated: 2026-01-31
 
+# Allow all crawlers to access all content
 User-agent: *
 Allow: /
+
+# Disallow crawling of API routes and private directories
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+# Special rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0.5
+
+# Special rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0.5
+
+# Block bad bots
+User-agent: AhrefsBot
+Crawl-delay: 2
+
+User-agent: SemrushBot
+Crawl-delay: 2
+
+User-agent: MJ12bot
+Crawl-delay: 2
 
 # Sitemap location
 Sitemap: https://laptopfinderai.com/sitemap.xml
 
-# Crawl-delay (optional, helps with server load)
-Crawl-delay: 1
+# Host (preferred domain)
+Host: https://laptopfinderai.com
