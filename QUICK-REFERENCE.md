@@ -22,7 +22,7 @@
 
 **All these URLs redirect to `/laptops-for-students`:**
 
-```
+\`\`\`
 /best-laptop-for-students
 /good-laptops-for-students
 /top-rated-laptops-for-students
@@ -32,7 +32,7 @@
 /laptops-for-college
 /best-laptop-for-college
 /best-laptop-for-college-students
-```
+\`\`\`
 
 **Redirect Type:** 301 (Permanent)
 
@@ -128,7 +128,7 @@ All integrated into `/laptops-for-students` content:
 
 ## 📁 File Structure
 
-```
+\`\`\`
 /
 ├── app/
 │   ├── layout.tsx (site-wide layout, metadata)
@@ -152,7 +152,7 @@ All integrated into `/laptops-for-students` content:
     ├── SEO-STRATEGY.md (detailed SEO methodology)
     ├── IMPLEMENTATION-SUMMARY.md (what was built)
     └── QUICK-REFERENCE.md (this file)
-```
+\`\`\`
 
 ---
 
@@ -186,7 +186,7 @@ All integrated into `/laptops-for-students` content:
 **File:** `/app/laptops-for-students/page.tsx`
 **Line:** ~51-115 (recommendedLaptops array)
 
-```typescript
+\`\`\`typescript
 const recommendedLaptops = [
   {
     name: 'MacBook Air M3',
@@ -194,19 +194,19 @@ const recommendedLaptops = [
     // ... update specs
   },
 ]
-```
+\`\`\`
 
 ### Add New Redirect
 **File:** `/next.config.mjs`
 **Section:** `async redirects()`
 
-```javascript
+\`\`\`javascript
 {
   source: '/new-keyword-url',
   destination: '/laptops-for-students',
   permanent: true,
 }
-```
+\`\`\`
 
 ### Update Colors
 **File:** `/app/globals.css`

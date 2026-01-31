@@ -198,7 +198,7 @@ These URLs redirect to `/laptops-for-students` instead.
 
 ## 🔗 Site Architecture
 
-```
+\`\`\`
 Homepage (/)
 │
 ├── Laptops for Students (/laptops-for-students) ⭐ CANONICAL
@@ -209,7 +209,7 @@ Homepage (/)
 │
 ├── Laptops for Gaming (/laptops-for-gaming)
 └── Laptops for Business (/laptops-for-business)
-```
+\`\`\`
 
 **Hub and Spoke Model:**
 - Hub: `/laptops-for-students` (broad intent, high volume)

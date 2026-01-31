@@ -9,9 +9,9 @@ Use this checklist to ensure proper deployment and SEO setup.
 ### Local Testing
 
 - [ ] **Build succeeds without errors**
-  ```bash
+  \`\`\`bash
   npm run build
-  ```
+  \`\`\`
 
 - [ ] **All pages render correctly**
   - [ ] Homepage (`/`)
@@ -48,9 +48,9 @@ Use this checklist to ensure proper deployment and SEO setup.
 ### Step 1: Deploy to Production
 
 - [ ] **Deploy via Vercel (recommended)**
-  ```bash
+  \`\`\`bash
   vercel --prod
-  ```
+  \`\`\`
   OR push to main branch if using Git integration
 
 - [ ] **Verify deployment succeeded**
@@ -93,7 +93,7 @@ Use this checklist to ensure proper deployment and SEO setup.
   - [ ] Check that status code is 301 (not 302)
 
   Test these URLs:
-  ```
+  \`\`\`
   https://laptopfinderai.com/best-laptop-for-students
   https://laptopfinderai.com/good-laptops-for-students
   https://laptopfinderai.com/top-rated-laptops-for-students
@@ -103,7 +103,7 @@ Use this checklist to ensure proper deployment and SEO setup.
   https://laptopfinderai.com/laptops-for-college
   https://laptopfinderai.com/best-laptop-for-college
   https://laptopfinderai.com/best-laptop-for-college-students
-  ```
+  \`\`\`
 
 ### Step 4: Verify SEO Elements
 
@@ -111,11 +111,11 @@ Use this checklist to ensure proper deployment and SEO setup.
   - [ ] Right-click → View Page Source on canonical page
   
 - [ ] **Check meta tags present**
-  ```html
+  \`\`\`html
   <title>Best Laptops for Students & College Students 2026 | LaptopFinder AI</title>
   <meta name="description" content="..." />
   <link rel="canonical" href="https://laptopfinderai.com/laptops-for-students" />
-  ```
+  \`\`\`
 
 - [ ] **Check structured data present**
   - [ ] Look for `<script type="application/ld+json">` tags
@@ -123,10 +123,10 @@ Use this checklist to ensure proper deployment and SEO setup.
   - [ ] Should see Breadcrumb schema
 
 - [ ] **Verify Open Graph tags**
-  ```html
+  \`\`\`html
   <meta property="og:title" content="..." />
   <meta property="og:description" content="..." />
-  ```
+  \`\`\`
 
 ### Step 5: Test with SEO Tools
 
@@ -440,7 +440,7 @@ _____________________________________________
 
 Test these after deployment:
 
-```
+\`\`\`
 Homepage:
 https://laptopfinderai.com
 
@@ -456,7 +456,7 @@ https://laptopfinderai.com/sitemap.xml
 Redirect Test (should redirect):
 https://laptopfinderai.com/best-laptop-for-students
 https://laptopfinderai.com/laptops-for-college
-```
+\`\`\`
 
 ---
 
