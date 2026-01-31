@@ -11,6 +11,7 @@ export function AppHeader() {
 
   const navigation = [
     { name: 'Home', href: '/' },
+    { name: 'All Laptops', href: '/laptops' },
     { name: 'For Students', href: '/laptops-for-students' },
     { name: 'For Gaming', href: '/laptops-for-gaming' },
     { name: 'For Business', href: '/laptops-for-business' },
