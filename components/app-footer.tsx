@@ -50,11 +50,44 @@ export function AppFooter() {
             ))}
           </nav>
 
+          {/* Legal Links */}
+          <nav className="flex flex-wrap justify-center gap-4 mb-6 text-sm">
+            <Link
+              href="/terms"
+              className="text-primary-foreground/70 hover:text-accent transition-colors"
+            >
+              Terms of Service
+            </Link>
+            <span className="text-primary-foreground/30">•</span>
+            <Link
+              href="/privacy"
+              className="text-primary-foreground/70 hover:text-accent transition-colors"
+            >
+              Privacy Policy
+            </Link>
+            <span className="text-primary-foreground/30">•</span>
+            <Link
+              href="/affiliate"
+              className="text-primary-foreground/70 hover:text-accent transition-colors"
+            >
+              Affiliate Disclosure
+            </Link>
+            <span className="text-primary-foreground/30">•</span>
+            <Link
+              href="/contact"
+              className="text-primary-foreground/70 hover:text-accent transition-colors"
+            >
+              Contact Us
+            </Link>
+          </nav>
+
           {/* Cookie Settings */}
           <div className="mb-6">
-            <Button variant="outline" size="sm" className="border-primary-foreground/20 hover:bg-primary-foreground/10 bg-transparent">
-              <Cookie className="h-4 w-4 mr-2" />
-              Cookie Settings
+            <Button asChild variant="outline" size="sm" className="border-primary-foreground/20 hover:bg-primary-foreground/10 bg-transparent">
+              <Link href="/cookie-settings">
+                <Cookie className="h-4 w-4 mr-2" />
+                Cookie Settings
+              </Link>
             </Button>
           </div>
 
