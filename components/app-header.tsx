@@ -39,28 +39,17 @@ export function AppHeader() {
           ))}
         </nav>
 
-        {/* AI Finder Button - Desktop */}
-        <Button 
-          asChild 
-          size="sm"
-          className="hidden md:flex bg-accent hover:bg-accent/90 text-accent-foreground shadow-md hover:shadow-[var(--shadow-glow)] transition-all"
+        {/* LaptopFinder AI Link - Desktop & Mobile */}
+        <a 
+          href="https://laptopfinderai.com" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 px-4 py-2 rounded-md bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-sm shadow-md hover:shadow-[var(--shadow-glow)] transition-all whitespace-nowrap"
         >
-          <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
-            <Sparkles className="h-4 w-4 mr-2" />
-            Find with AI
-          </a>
-        </Button>
-
-        {/* AI Finder Button - Mobile Icon */}
-        <Button 
-          asChild 
-          size="icon"
-          className="md:hidden bg-accent hover:bg-accent/90 text-accent-foreground"
-        >
-          <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
-            <Sparkles className="h-5 w-5" />
-          </a>
-        </Button>
+          <Sparkles className="h-4 w-4" />
+          <span className="hidden sm:inline">LaptopFinder AI</span>
+          <span className="sm:hidden">Find AI</span>
+        </a>
 
         {/* Mobile Navigation */}
         <Sheet open={isOpen} onOpenChange={setIsOpen}>
