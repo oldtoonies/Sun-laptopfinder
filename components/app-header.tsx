@@ -22,8 +22,7 @@ export function AppHeader() {
       <div className="container mx-auto flex h-14 sm:h-16 items-center justify-between px-4 gap-4">
         <Link href="/" className="flex items-center gap-2 font-bold text-lg hover:opacity-80 transition-opacity flex-shrink-0">
           <Laptop className="h-6 w-6 text-accent" />
-          <span className="text-foreground hidden sm:inline">LaptopFinder AI</span>
-          <span className="text-foreground sm:hidden">LFAI</span>
+          <span className="text-foreground">LaptopFinder AI</span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -38,29 +37,6 @@ export function AppHeader() {
             </Link>
           ))}
         </nav>
-
-        {/* AI Finder Button - Desktop */}
-        <Button 
-          asChild 
-          size="sm"
-          className="hidden md:flex bg-accent hover:bg-accent/90 text-accent-foreground shadow-md hover:shadow-[var(--shadow-glow)] transition-all"
-        >
-          <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
-            <Sparkles className="h-4 w-4 mr-2" />
-            Find with AI
-          </a>
-        </Button>
-
-        {/* AI Finder Button - Mobile Icon */}
-        <Button 
-          asChild 
-          size="icon"
-          className="md:hidden bg-accent hover:bg-accent/90 text-accent-foreground"
-        >
-          <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
-            <Sparkles className="h-5 w-5" />
-          </a>
-        </Button>
 
         {/* Mobile Navigation */}
         <Sheet open={isOpen} onOpenChange={setIsOpen}>
@@ -81,17 +57,6 @@ export function AppHeader() {
                   {item.name}
                 </Link>
               ))}
-              <div className="pt-4 border-t border-border">
-                <Button 
-                  asChild 
-                  className="w-full bg-accent hover:bg-accent/90 text-accent-foreground"
-                >
-                  <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
-                    <Sparkles className="h-4 w-4 mr-2" />
-                    Find Laptop with AI
-                  </a>
-                </Button>
-              </div>
             </nav>
           </SheetContent>
         </Sheet>
