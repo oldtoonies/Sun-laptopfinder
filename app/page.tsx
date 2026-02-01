@@ -71,12 +71,12 @@ export default function HomePage() {
               </p>
 
               <div className="flex flex-wrap gap-4 justify-center">
-                <Link href="/laptops-for-students">
+                <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
                   <Button size="lg" className="shadow-lg hover:shadow-[var(--shadow-glow)] transition-all">
-                    <GraduationCap className="h-5 w-5 mr-2" />
-                    Find Student Laptops
+                    <Sparkles className="h-5 w-5 mr-2" />
+                    Find Laptop With AI
                   </Button>
-                </Link>
+                </a>
                 <Link href="/laptops">
                   <Button size="lg" variant="outline">
                     Browse All Laptops
