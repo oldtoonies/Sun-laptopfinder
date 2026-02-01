@@ -38,8 +38,39 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ]
 
-  // Secondary pages
-  const secondaryPages: MetadataRoute.Sitemap = []
+  // Legal and info pages
+  const legalPages = [
+    {
+      url: `${baseUrl}/terms`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/privacy`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/affiliate`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/contact`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    },
+    {
+      url: `${baseUrl}/cookie-settings`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.4,
+    },
+  ]
 
-  return [...mainPages, ...secondaryPages]
+  return [...mainPages, ...legalPages]
 }
