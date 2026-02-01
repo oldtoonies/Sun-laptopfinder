@@ -24,16 +24,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly' as const,
       priority: 0.9,
     },
-  ]
-
-  // Secondary pages
-  const secondaryPages = [
     {
       url: `${baseUrl}/laptops-for-business`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,
-      priority: 0.8,
+      priority: 0.9,
     },
+  ]
+
+  // Secondary pages
+  const secondaryPages = [
     {
       url: `${baseUrl}/budget-laptops`,
       lastModified: currentDate,

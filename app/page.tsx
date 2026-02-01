@@ -28,7 +28,7 @@ const categories = [
     title: 'Business & Professionals',
     description: 'Reliable, secure laptops built for productivity and enterprise use',
     href: '/laptops-for-business',
-    badge: 'Coming Soon',
+    badge: 'New',
     color: 'text-accent',
   },
 ]

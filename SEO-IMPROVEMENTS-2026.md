@@ -54,44 +54,44 @@ All icons feature the LaptopFinder AI brand: a cyan laptop with magnifying glass
 ## 3. Enhanced Metadata (layout.tsx)
 
 ### New Meta Tags
-```typescript
+\`\`\`typescript
 - keywords: Array of relevant search terms
 - authors: Brand attribution
 - creator/publisher: LaptopFinder AI
 - metadataBase: Canonical domain
 - alternates.canonical: Root URL reference
-```
+\`\`\`
 
 ### Open Graph Tags
-```typescript
+\`\`\`typescript
 - title, description, url
 - siteName: LaptopFinder AI
 - locale: en_US
 - type: website
-```
+\`\`\`
 
 ### Twitter Card Tags
-```typescript
+\`\`\`typescript
 - card: summary_large_image
 - title, description for social shares
-```
+\`\`\`
 
 ### Robots Meta
-```typescript
+\`\`\`typescript
 - index: true, follow: true
 - googleBot specific settings
 - max-video-preview: -1
 - max-image-preview: large
 - max-snippet: -1
-```
+\`\`\`
 
 ### Updated Icons
-```typescript
+\`\`\`typescript
 - favicon.ico (standard)
 - 16x16 and 32x32 PNG favicons
 - Apple touch icon (180x180)
 - Web manifest link
-```
+\`\`\`
 
 ---
 
@@ -119,7 +119,7 @@ All icons feature the LaptopFinder AI brand: a cyan laptop with magnifying glass
 ## 5. Enhanced robots.txt
 
 ### Improvements
-```
+\`\`\`
 1. Updated with current date
 2. Clear section organization
 3. Allow/Disallow rules for:
@@ -132,7 +132,7 @@ All icons feature the LaptopFinder AI brand: a cyan laptop with magnifying glass
    - SEO tools: 2s crawl delay (AhrefsBot, SemrushBot, MJ12bot)
 5. Sitemap location
 6. Host directive
-```
+\`\`\`
 
 ### New robots.ts
 Created dynamic Next.js robots route handler:
@@ -146,7 +146,7 @@ Created dynamic Next.js robots route handler:
 ## 6. Web App Manifest (site.webmanifest)
 
 ### Configuration
-```json
+\`\`\`json
 {
   "name": "LaptopFinder AI",
   "short_name": "LaptopFinder",
@@ -156,7 +156,7 @@ Created dynamic Next.js robots route handler:
   "background_color": "#0f172a",
   "display": "standalone"
 }
-```
+\`\`\`
 
 ### Benefits
 - Progressive Web App (PWA) ready
