@@ -85,6 +85,47 @@ const nextConfig = {
         destination: '/laptops-for-gaming',
         permanent: true,
       },
+      // Business laptop redirects
+      {
+        source: '/best-business-laptop',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
+      {
+        source: '/best-laptop-for-business',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
+      {
+        source: '/good-business-laptop',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
+      {
+        source: '/best-work-laptop',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
+      {
+        source: '/work-laptop',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
+      {
+        source: '/laptop-for-remote-work',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
+      {
+        source: '/best-enterprise-laptops',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
+      {
+        source: '/best-corporate-laptops',
+        destination: '/laptops-for-business',
+        permanent: true,
+      },
     ]
   },
 }
