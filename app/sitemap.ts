@@ -30,17 +30,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly' as const,
       priority: 0.9,
     },
-  ]
-
-  // Secondary pages
-  const secondaryPages = [
     {
       url: `${baseUrl}/budget-laptops`,
       lastModified: currentDate,
       changeFrequency: 'weekly' as const,
-      priority: 0.7,
+      priority: 0.9,
     },
   ]
+
+  // Secondary pages
+  const secondaryPages: MetadataRoute.Sitemap = []
 
   return [...mainPages, ...secondaryPages]
 }

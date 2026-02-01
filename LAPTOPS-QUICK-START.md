@@ -3,22 +3,22 @@
 ## Setup (Required)
 
 1. **Set Environment Variable**
-   ```bash
+   \`\`\`bash
    # Add to your .env.local file
    NEXT_PUBLIC_API_BASE_URL=https://api.laptopfinderai.com
-   ```
+   \`\`\`
 
 2. **Install Dependencies** (if not already installed)
-   ```bash
+   \`\`\`bash
    npm install
    # or
    pnpm install
-   ```
+   \`\`\`
 
 3. **Run Development Server**
-   ```bash
+   \`\`\`bash
    npm run dev
-   ```
+   \`\`\`
 
 4. **Visit the Pages**
    - Listing: http://localhost:3000/laptops
@@ -42,7 +42,7 @@
 ### URL State Management
 
 All filters are in the URL for SEO:
-```
+\`\`\`
 /laptops?
   brand=Dell&
   brand=HP&
@@ -51,40 +51,40 @@ All filters are in the URL for SEO:
   ramGb=16&
   sort=price_asc&
   page=2
-```
+\`\`\`
 
 ### Filter Types
 
 **SELECT** (single choice):
-```typescript
+\`\`\`typescript
 // API Response
 { key: "brand", label: "Brand", type: "SELECT", values: [...] }
 
 // URL Param
 ?brand=Dell
-```
+\`\`\`
 
 **MULTISELECT** (multiple choices):
-```typescript
+\`\`\`typescript
 // API Response
 { key: "ports", label: "Ports", type: "MULTISELECT", values: [...] }
 
 // URL Params (repeated)
 ?ports=USB-C&ports=HDMI
-```
+\`\`\`
 
 **RANGE** (min/max):
-```typescript
+\`\`\`typescript
 // API Response
 { key: "price", label: "Price", type: "RANGE", min: 299, max: 2499 }
 
 // URL Params
 ?price_min=500&price_max=1500
-```
+\`\`\`
 
 ## Component Overview
 
-```
+\`\`\`
 LaptopsContent (client component)
 ├── FilterSidebar (desktop, sticky)
 │   └── FilterSection × N
@@ -95,7 +95,7 @@ LaptopsContent (client component)
 ├── ActiveFilterChips
 ├── LaptopCard Grid
 └── Pagination
-```
+\`\`\`
 
 ## Common Tasks
 
@@ -115,7 +115,7 @@ All styles use design tokens from `/app/globals.css`:
 ### Change Cache Duration
 
 In `/lib/api.ts`:
-```typescript
+\`\`\`typescript
 // Filters: 10 min
 next: { revalidate: 600 }
 
@@ -124,7 +124,7 @@ next: { revalidate: 180 }
 
 // Detail: 30 min
 next: { revalidate: 1800 }
-```
+\`\`\`
 
 ### Add More Sort Options
 
@@ -156,7 +156,7 @@ next: { revalidate: 1800 }
 ## API Response Examples
 
 ### Filters
-```json
+\`\`\`json
 [
   {
     "key": "brand",
@@ -175,10 +175,10 @@ next: { revalidate: 1800 }
     "max": 2499
   }
 ]
-```
+\`\`\`
 
 ### Laptops List
-```json
+\`\`\`json
 {
   "items": [
     {
@@ -199,10 +199,10 @@ next: { revalidate: 1800 }
   },
   "appliedFilters": { ... }
 }
-```
+\`\`\`
 
 ### Laptop Detail
-```json
+\`\`\`json
 {
   "id": "uuid",
   "slug": "dell-xps-15",
@@ -224,11 +224,11 @@ next: { revalidate: 1800 }
   },
   ...
 }
-```
+\`\`\`
 
 ## Testing Commands
 
-```bash
+\`\`\`bash
 # Development
 npm run dev
 
@@ -243,7 +243,7 @@ npx tsc --noEmit
 
 # Lint
 npm run lint
-```
+\`\`\`
 
 ## Performance Tips
 

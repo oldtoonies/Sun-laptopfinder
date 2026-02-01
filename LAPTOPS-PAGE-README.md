@@ -76,7 +76,7 @@ Two new routes have been added:
 
 ## File Structure
 
-```
+\`\`\`
 /app/laptops/
   page.tsx                    # Listing page (SSR wrapper)
   laptops-content.tsx         # Client component with filters/search
@@ -94,7 +94,7 @@ Two new routes have been added:
 /lib/
   api.ts                      # API client (getFilters, getLaptops, getLaptop)
   query.ts                    # URL query param utilities
-```
+\`\`\`
 
 ## API Integration
 
@@ -102,9 +102,9 @@ Two new routes have been added:
 
 Set `NEXT_PUBLIC_API_BASE_URL` in your environment (see `.env.example`):
 
-```bash
+\`\`\`bash
 NEXT_PUBLIC_API_BASE_URL=https://api.laptopfinderai.com
-```
+\`\`\`
 
 ### Endpoints Used
 
