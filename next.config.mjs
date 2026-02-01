@@ -126,6 +126,42 @@ const nextConfig = {
         destination: '/laptops-for-business',
         permanent: true,
       },
+      // Budget laptop redirects
+      {
+        source: '/best-budget-laptop',
+        destination: '/budget-laptops',
+        permanent: true,
+      },
+      {
+        source: '/best-affordable-laptops',
+        destination: '/budget-laptops',
+        permanent: true,
+      },
+      {
+        source: '/good-budget-laptops',
+        destination: '/budget-laptops',
+        permanent: true,
+      },
+      {
+        source: '/cheap-laptop-computers',
+        destination: '/budget-laptops',
+        permanent: true,
+      },
+      {
+        source: '/cheap-notebook-laptop',
+        destination: '/budget-laptops',
+        permanent: true,
+      },
+      {
+        source: '/best-bargain-laptops',
+        destination: '/budget-laptops',
+        permanent: true,
+      },
+      {
+        source: '/best-economical-laptop',
+        destination: '/budget-laptops',
+        permanent: true,
+      },
     ]
   },
 }

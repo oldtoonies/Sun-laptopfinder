@@ -1,6 +1,6 @@
 import { AppHeader } from '@/components/app-header'
 import { AppFooter } from '@/components/app-footer'
-import { Laptop, GraduationCap, Gamepad2, Briefcase, Sparkles, ArrowRight } from 'lucide-react'
+import { Laptop, GraduationCap, Gamepad2, Briefcase, DollarSign, Sparkles, ArrowRight } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
@@ -28,6 +28,14 @@ const categories = [
     title: 'Business & Professionals',
     description: 'Reliable, secure laptops built for productivity and enterprise use',
     href: '/laptops-for-business',
+    badge: 'New',
+    color: 'text-accent',
+  },
+  {
+    icon: DollarSign,
+    title: 'Budget & Affordable',
+    description: 'Best budget laptops with great value—affordable picks that don\'t feel cheap',
+    href: '/budget-laptops',
     badge: 'New',
     color: 'text-accent',
   },
@@ -90,7 +98,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
               {categories.map((category) => {
                 const Icon = category.icon
                 return (
