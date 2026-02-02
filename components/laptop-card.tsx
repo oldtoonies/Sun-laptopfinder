@@ -3,71 +3,58 @@ import Link from 'next/link';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Cpu, HardDrive, Monitor, MemoryStick } from 'lucide-react';
+import { displayTitle, formatPrice, getEssentialSpecs } from '@/lib/utils';
 import type { LaptopListItem } from '@/lib/api';
 
 export function LaptopCard({ laptop }: { laptop: LaptopListItem }) {
+  const title = displayTitle(laptop.title, laptop.brand);
+  const specs = getEssentialSpecs(laptop);
+
   return (
     <Card className="border-border hover:shadow-lg transition-all duration-300 flex flex-col h-full">
       <CardHeader className="p-0">
         <div className="relative w-full aspect-video bg-muted overflow-hidden rounded-t-lg">
           <Image
             src={laptop.primaryImageUrl}
-            alt={`${laptop.brand} ${laptop.title}`}
+            alt={title}
             fill
             className="object-cover"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
         </div>
       </CardHeader>
-      <CardContent className="flex-1 p-4 space-y-3">
-        <div className="flex items-start justify-between gap-2">
+      <CardContent className="flex-1 p-4 space-y-3 flex flex-col min-w-0">
+        <div className="flex items-start justify-between gap-2 min-w-0">
           <div className="flex-1 min-w-0">
-            <h3 className="font-semibold text-base leading-tight mb-1 text-balance">
-              {laptop.brand} {laptop.title}
+            <h3 className="font-semibold text-base leading-snug text-balance line-clamp-2" title={title}>
+              {title}
             </h3>
-            <Badge variant="secondary" className="text-xs">
+            <Badge variant="secondary" className="text-xs mt-1">
               {laptop.category}
             </Badge>
           </div>
-          {laptop.price && (
+          {laptop.price != null && (
             <div className="text-right flex-shrink-0">
-              <p className="font-bold text-lg text-primary">
-                £{laptop.price.toLocaleString()}
+              <p className="font-bold text-lg text-primary tabular-nums" data-currency={laptop.currency || 'GBP'}>
+                {formatPrice(laptop.price, laptop.currency)}
               </p>
             </div>
           )}
         </div>
 
-        <div className="grid grid-cols-2 gap-2 text-xs text-muted-foreground">
-          {laptop.ramGb && (
-            <div className="flex items-center gap-1.5">
-              <MemoryStick className="h-3.5 w-3.5 flex-shrink-0" />
-              <span className="truncate">{laptop.ramGb}GB RAM</span>
+        <dl className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-muted-foreground flex-1">
+          {specs.map(({ label, value }) => (
+            <div key={label} className="flex gap-1.5 min-w-0">
+              <dt className="flex-shrink-0 text-muted-foreground/80">{label}:</dt>
+              <dd className="truncate font-medium text-foreground/90" title={value}>
+                {value}
+              </dd>
             </div>
-          )}
-          {laptop.storageGb && (
-            <div className="flex items-center gap-1.5">
-              <HardDrive className="h-3.5 w-3.5 flex-shrink-0" />
-              <span className="truncate">{laptop.storageGb}GB</span>
-            </div>
-          )}
-          {laptop.screenSizeIn && (
-            <div className="flex items-center gap-1.5">
-              <Monitor className="h-3.5 w-3.5 flex-shrink-0" />
-              <span className="truncate">{laptop.screenSizeIn}"</span>
-            </div>
-          )}
-          {laptop.cpuModel && (
-            <div className="flex items-center gap-1.5 col-span-2">
-              <Cpu className="h-3.5 w-3.5 flex-shrink-0" />
-              <span className="truncate">{laptop.cpuModel}</span>
-            </div>
-          )}
-        </div>
+          ))}
+        </dl>
       </CardContent>
       <CardFooter className="p-4 pt-0">
-        <Button asChild className="w-full" variant="outline">
+        <Button asChild className="w-full" variant="outline" size="sm">
           <Link href={`/laptops/${laptop.slug}`}>
             View Details
           </Link>

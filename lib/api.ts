@@ -20,9 +20,15 @@ export type LaptopListItem = {
   primaryImageUrl: string;
   ramGb: number | null;
   storageGb: number | null;
+  storageType: string | null;
   screenSizeIn: number | null;
+  screenResolution: string | null;
+  refreshRateHz: number | null;
   cpuModel: string | null;
   gpuModel: string | null;
+  batteryHours: number | null;
+  weightKg: number | null;
+  os: string | null;
 };
 
 export type LaptopsResponse = {
