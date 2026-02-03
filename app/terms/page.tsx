@@ -6,6 +6,10 @@ import { FileText } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Terms of Service | LaptopFinder AI',
   description: 'Terms of Service for LaptopFinder AI - Read our terms and conditions for using our laptop recommendation service.',
+  robots: {
+    index: false,
+    follow: true,
+  },
 }
 
 export default function TermsPage() {

@@ -8,6 +8,10 @@ import { siteConfig } from '@/lib/config'
 export const metadata: Metadata = {
   title: 'Contact Us | LaptopFinder AI',
   description: 'Get in touch with LaptopFinder AI - We\'re here to help with your laptop search questions.',
+  robots: {
+    index: false,
+    follow: true,
+  },
 }
 
 export default function ContactPage() {
