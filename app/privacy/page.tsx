@@ -6,6 +6,10 @@ import { Shield } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Privacy Policy | LaptopFinder AI',
   description: 'Privacy Policy for LaptopFinder AI - Learn how we collect, use, and protect your personal information.',
+  robots: {
+    index: false,
+    follow: true,
+  },
 }
 
 export default function PrivacyPage() {

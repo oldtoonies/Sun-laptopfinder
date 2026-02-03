@@ -6,6 +6,10 @@ import { DollarSign } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Affiliate Disclosure | LaptopFinder AI',
   description: 'Affiliate Disclosure for LaptopFinder AI - Learn about our affiliate relationships and how we earn commissions.',
+  robots: {
+    index: false,
+    follow: true,
+  },
 }
 
 export default function AffiliatePage() {
