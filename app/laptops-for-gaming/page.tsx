@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { LaptopsForGamingContent } from './laptops-for-gaming-content'
+import { siteConfig } from '@/lib/config'
 
 export const metadata: Metadata = {
   title: 'Best Gaming Laptop 2026 – AI Gaming Laptop Recommendations',
@@ -27,10 +28,10 @@ export const metadata: Metadata = {
     description:
       'Find the best gaming laptop for your budget. Compare GPU tiers, displays, thermals, and top models like Nitro 5, Zephyrus G14, Legion, Omen, and Alienware.',
     type: 'website',
-    url: 'https://laptopfinderai.com/laptops-for-gaming',
+    url: `${siteConfig.url}/laptops-for-gaming`,
   },
   alternates: {
-    canonical: 'https://laptopfinderai.com/laptops-for-gaming',
+    canonical: `${siteConfig.url}/laptops-for-gaming`,
   },
 }
 

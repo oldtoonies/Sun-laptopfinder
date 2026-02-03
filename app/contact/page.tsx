@@ -3,6 +3,7 @@ import { AppHeader } from '@/components/app-header'
 import { AppFooter } from '@/components/app-footer'
 import { Mail, MessageSquare, HelpCircle } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { siteConfig } from '@/lib/config'
 
 export const metadata: Metadata = {
   title: 'Contact Us | LaptopFinder AI',
@@ -51,7 +52,7 @@ export default function ContactPage() {
                     For general questions, feedback, or partnership opportunities, please use our main website's contact form:
                   </p>
                   <a 
-                    href="https://laptopfinderai.com/contact" 
+                    href="{siteConfig.url}/contact" 
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center text-accent hover:underline font-medium"
@@ -79,7 +80,7 @@ export default function ContactPage() {
                     For technical support or help using our laptop finder tool, visit our main website where our AI assistant can help you immediately:
                   </p>
                   <a 
-                    href="https://laptopfinderai.com" 
+                    href="{siteConfig.url}" 
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center text-accent hover:underline font-medium"
@@ -99,7 +100,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-xl font-semibold mb-2 text-foreground">How do I find the best laptop for my needs?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Visit our main website at <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">laptopfinderai.com</a> and use our AI-powered search tool. Simply describe what you need the laptop for, and our AI will recommend the best options for your specific requirements and budget.
+                    Visit our main website at <a href="{siteConfig.url}" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">laptopfinderai.com</a> and use our AI-powered search tool. Simply describe what you need the laptop for, and our AI will recommend the best options for your specific requirements and budget.
                   </p>
                 </div>
 
@@ -127,7 +128,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-xl font-semibold mb-2 text-foreground">Can you help me compare specific laptop models?</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Absolutely! Visit <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">laptopfinderai.com</a> and use our AI chat to compare specific models. Our AI can provide detailed comparisons based on specs, performance, price, and your specific use case.
+                    Absolutely! Visit <a href="{siteConfig.url}" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">laptopfinderai.com</a> and use our AI chat to compare specific models. Our AI can provide detailed comparisons based on specs, performance, price, and your specific use case.
                   </p>
                 </div>
 
@@ -147,7 +148,7 @@ export default function ContactPage() {
                 Use our AI-powered search to get personalized laptop recommendations tailored to your specific needs and budget.
               </p>
               <a 
-                href="https://laptopfinderai.com" 
+                href="{siteConfig.url}" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-6 py-3 bg-accent hover:bg-accent/90 text-accent-foreground font-semibold rounded-lg shadow-md hover:shadow-[var(--shadow-glow)] transition-all"
