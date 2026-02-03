@@ -61,7 +61,12 @@ export const metadata: Metadata = {
     ],
   },
   manifest: '/site.webmanifest',
-    generator: 'v0.app'
+  generator: 'v0.app',
+  verification: {
+    other: {
+      'msvalidate.01': 'BBC8C1A6DC3AB600690C8216F4D35907',
+    },
+  },
 }
 
 export default function RootLayout({
