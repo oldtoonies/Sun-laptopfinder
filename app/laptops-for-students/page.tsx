@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { LaptopsForStudentsContent } from './laptops-for-students-content'
+import { siteConfig } from '@/lib/config'
 
 export const metadata: Metadata = {
   title: 'Best Laptops for Students & College Students 2026 | LaptopFinder AI',
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     type: 'article',
   },
   alternates: {
-    canonical: 'https://laptopfinderai.com/laptops-for-students',
+    canonical: `${siteConfig.url}/laptops-for-students`,
   },
 }
 

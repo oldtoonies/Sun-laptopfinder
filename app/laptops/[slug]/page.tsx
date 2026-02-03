@@ -12,6 +12,7 @@ import { ExternalLink, ChevronRight, Home } from 'lucide-react';
 import { getLaptop } from '@/lib/api';
 import type { LaptopDetail } from '@/lib/api';
 import { formatPrice, displayTitle } from '@/lib/utils';
+import { siteConfig } from '@/lib/config';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -101,7 +102,7 @@ export default async function LaptopDetailPage({ params }: PageProps) {
         price: laptop.price,
         priceCurrency: laptop.currency || 'GBP',
         availability: 'https://schema.org/InStock',
-        url: laptop.affiliateUrl || `https://laptopfinderai.com/laptops/${slug}`,
+        url: laptop.affiliateUrl || `${siteConfig.url}/laptops/${slug}`,
       },
     }),
   };

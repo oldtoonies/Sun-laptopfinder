@@ -1,6 +1,7 @@
 import { Cookie, Sparkles, Laptop } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
+import { siteConfig } from '@/lib/config'
 
 export function AppFooter() {
   const currentYear = new Date().getFullYear()
@@ -25,12 +26,12 @@ export function AppFooter() {
             <p className="text-primary-foreground/80 mb-6 max-w-2xl mx-auto">
               Use our AI-powered search to discover the best laptop tailored to your specific needs, budget, and preferences.
             </p>
-            <Button 
+            <Button
               asChild
               size="lg"
               className="bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg hover:shadow-[var(--shadow-glow)] transition-all"
             >
-              <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
+              <a href={siteConfig.url} target="_blank" rel="noopener noreferrer">
                 <Sparkles className="h-5 w-5 mr-2" />
                 Find Laptop with AI
               </a>

@@ -614,7 +614,7 @@ export function BudgetLaptopsContent() {
             name: 'LaptopFinder AI',
             logo: {
               '@type': 'ImageObject',
-              url: 'https://laptopfinderai.com/logo.png',
+              url: 'https://laptop.laptopfinderai.com/logo.png',
             },
           },
           datePublished: '2026-01-31',
@@ -629,13 +629,13 @@ export function BudgetLaptopsContent() {
               '@type': 'ListItem',
               position: 1,
               name: 'Home',
-              item: 'https://laptopfinderai.com',
+              item: 'https://laptop.laptopfinderai.com',
             },
             {
               '@type': 'ListItem',
               position: 2,
               name: 'Budget Laptops',
-              item: 'https://laptopfinderai.com/budget-laptops',
+              item: 'https://laptop.laptopfinderai.com/budget-laptops',
             },
           ],
         }}
@@ -1996,7 +1996,7 @@ export function BudgetLaptopsContent() {
                   className="shadow-lg hover:shadow-[var(--shadow-glow)] transition-all"
                   asChild
                 >
-                  <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
+                  <a href="https://laptop.laptopfinderai.com" target="_blank" rel="noopener noreferrer">
                     <Sparkles className="h-5 w-5 mr-2" />
                     Find My Perfect Laptop
                   </a>

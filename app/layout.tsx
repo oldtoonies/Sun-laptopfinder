@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { CookieConsent } from '@/components/cookie-consent'
+import { siteConfig } from '@/lib/config'
 import './globals.css'
 
 const _geist = Geist({ subsets: ["latin"] });
@@ -10,20 +11,20 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: 'LaptopFinder AI - Find Your Perfect Laptop',
-  description: 'Discover the best laptops powered by AI recommendations. Expert guides for students, gamers, professionals, and more.',
-  keywords: ['laptop finder', 'best laptops', 'laptop recommendations', 'AI laptop search', 'student laptops', 'gaming laptops', 'laptop buying guide'],
-  authors: [{ name: 'LaptopFinder AI' }],
-  creator: 'LaptopFinder AI',
-  publisher: 'LaptopFinder AI',
-  metadataBase: new URL('https://laptopfinderai.com'),
+  description: siteConfig.description,
+  keywords: siteConfig.keywords,
+  authors: [{ name: siteConfig.name }],
+  creator: siteConfig.name,
+  publisher: siteConfig.name,
+  metadataBase: new URL(siteConfig.url),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'LaptopFinder AI - Find Your Perfect Laptop',
     description: 'Discover the best laptops powered by AI recommendations',
-    url: 'https://laptopfinderai.com',
-    siteName: 'LaptopFinder AI',
+    url: siteConfig.url,
+    siteName: siteConfig.name,
     locale: 'en_US',
     type: 'website',
   },

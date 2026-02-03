@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { siteConfig } from '@/lib/config'
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -23,7 +24,7 @@ export default function robots(): MetadataRoute.Robots {
         crawlDelay: 2,
       },
     ],
-    sitemap: 'https://laptopfinderai.com/sitemap.xml',
-    host: 'https://laptopfinderai.com',
+    sitemap: `${siteConfig.url}/sitemap.xml`,
+    host: siteConfig.url,
   }
 }

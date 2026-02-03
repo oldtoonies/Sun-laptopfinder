@@ -569,7 +569,7 @@ export function LaptopsForBusinessContent() {
             name: 'LaptopFinder AI',
             logo: {
               '@type': 'ImageObject',
-              url: 'https://laptopfinderai.com/logo.png',
+              url: 'https://laptop.laptopfinderai.com/logo.png',
             },
           },
           datePublished: '2026-01-31',
@@ -584,13 +584,13 @@ export function LaptopsForBusinessContent() {
               '@type': 'ListItem',
               position: 1,
               name: 'Home',
-              item: 'https://laptopfinderai.com',
+              item: 'https://laptop.laptopfinderai.com',
             },
             {
               '@type': 'ListItem',
               position: 2,
               name: 'Business Laptops',
-              item: 'https://laptopfinderai.com/laptops-for-business',
+              item: 'https://laptop.laptopfinderai.com/laptops-for-business',
             },
           ],
         }}
@@ -1731,7 +1731,7 @@ export function LaptopsForBusinessContent() {
                 </p>
 
                 <Button size="lg" className="shadow-lg hover:shadow-[var(--shadow-glow)] transition-all" asChild>
-                  <a href="https://laptopfinderai.com" target="_blank" rel="noopener noreferrer">
+                  <a href="https://laptop.laptopfinderai.com" target="_blank" rel="noopener noreferrer">
                     <Sparkles className="h-5 w-5 mr-2" />
                     Find with AI
                   </a>

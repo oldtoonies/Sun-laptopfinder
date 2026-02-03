@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { LaptopsForBusinessContent } from './laptops-for-business-content'
+import { siteConfig } from '@/lib/config'
 
 export const metadata: Metadata = {
   title: 'Best Business Laptop 2026 – Work & Enterprise Recommendations',
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
     type: 'article',
   },
   alternates: {
-    canonical: 'https://laptopfinderai.com/laptops-for-business',
+    canonical: `${siteConfig.url}/laptops-for-business`,
   },
 }
 

@@ -616,7 +616,7 @@ export function LaptopsForGamingContent() {
             name: 'LaptopFinder AI',
             logo: {
               '@type': 'ImageObject',
-              url: 'https://laptopfinderai.com/logo.png',
+              url: 'https://laptop.laptopfinderai.com/logo.png',
             },
           },
           datePublished: '2026-01-31',
@@ -631,13 +631,13 @@ export function LaptopsForGamingContent() {
               '@type': 'ListItem',
               position: 1,
               name: 'Home',
-              item: 'https://laptopfinderai.com',
+              item: 'https://laptop.laptopfinderai.com',
             },
             {
               '@type': 'ListItem',
               position: 2,
               name: 'Gaming Laptops',
-              item: 'https://laptopfinderai.com/laptops-for-gaming',
+              item: 'https://laptop.laptopfinderai.com/laptops-for-gaming',
             },
           ],
         }}
