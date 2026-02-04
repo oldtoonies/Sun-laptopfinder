@@ -15,6 +15,7 @@ export function AppHeader() {
     { name: 'For Students', href: '/laptops-for-students' },
     { name: 'For Gaming', href: '/laptops-for-gaming' },
     { name: 'For Business', href: '/laptops-for-business' },
+    { name: 'For Programming', href: '/laptops-for-programming' },
   ]
 
   return (

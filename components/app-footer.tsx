@@ -10,6 +10,7 @@ export function AppFooter() {
     { name: 'Gaming Laptops', href: '/laptops-for-gaming' },
     { name: 'Student Laptops', href: '/laptops-for-students' },
     { name: 'Business Laptops', href: '/laptops-for-business' },
+    { name: 'Programming Laptops', href: '/laptops-for-programming' },
     { name: 'Budget Laptops', href: '/budget-laptops' },
   ]
 
