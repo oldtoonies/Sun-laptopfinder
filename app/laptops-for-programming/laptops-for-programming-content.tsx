@@ -16,6 +16,9 @@ import {
   ArrowRight,
   Sparkles,
   Laptop,
+  MessageSquare,
+  Clock,
+  TrendingUp,
 } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -273,6 +276,94 @@ export function LaptopsForProgrammingContent() {
                 </div>
 
                 <p className="text-sm text-muted-foreground mt-6">Free Forever • No Sign-up • 30 Second Results</p>
+              </div>
+            </div>
+          </section>
+
+          {/* How It Works */}
+          <section className="py-12 md:py-16 bg-background border-b border-border">
+            <div className="container mx-auto px-4 max-w-6xl">
+              <div className="text-center mb-12">
+                <Badge variant="secondary" className="mb-4 rounded-full px-4 py-1.5 bg-accent/10 text-accent border-accent/20">
+                  How It Works
+                </Badge>
+                <h2 className="text-2xl md:text-3xl font-bold mb-4">How Our AI Quiz Works</h2>
+                <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
+                  Answer a few quick questions about your coding needs, budget, and preferences. Our AI analyzes your responses and matches you with the perfect programming laptop in seconds.
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <Card className="border-border text-center hover:shadow-lg transition-all duration-300">
+                  <CardHeader>
+                    <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mx-auto mb-4">
+                      <MessageSquare className="h-6 w-6 text-accent" />
+                    </div>
+                    <CardTitle className="text-lg">1. Answer Quick Questions</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      Tell us what matters most: your programming languages, development type, and must-have features
+                    </p>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-border text-center hover:shadow-lg transition-all duration-300">
+                  <CardHeader>
+                    <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mx-auto mb-4">
+                      <Sparkles className="h-6 w-6 text-accent" />
+                    </div>
+                    <CardTitle className="text-lg">2. AI Analyzes Your Needs</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      Our AI compares thousands of laptops based on specs, reviews, and real-world developer feedback
+                    </p>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-border text-center hover:shadow-lg transition-all duration-300">
+                  <CardHeader>
+                    <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mx-auto mb-4">
+                      <Clock className="h-6 w-6 text-accent" />
+                    </div>
+                    <CardTitle className="text-lg">3. Get Instant Results</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      Receive personalized recommendations in 30 seconds, ranked by how well they match your coding workflow
+                    </p>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-border text-center hover:shadow-lg transition-all duration-300">
+                  <CardHeader>
+                    <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mx-auto mb-4">
+                      <TrendingUp className="h-6 w-6 text-accent" />
+                    </div>
+                    <CardTitle className="text-lg">4. Compare & Decide</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground leading-relaxed">
+                      Review detailed specs, developer insights, and pricing to choose the best laptop for your programming needs
+                    </p>
+                  </CardContent>
+                </Card>
+              </div>
+
+              <div className="text-center mt-10">
+                <Button
+                  size="lg"
+                  className="shadow-lg hover:shadow-[var(--shadow-glow)] transition-all bg-accent text-accent-foreground hover:bg-accent/90"
+                  asChild
+                >
+                  <a href="https://laptop.laptopfinderai.com" target="_blank" rel="noopener noreferrer">
+                    <Sparkles className="h-5 w-5 mr-2" />
+                    Start the AI Quiz Now
+                    <ArrowRight className="h-5 w-5 ml-2" />
+                  </a>
+                </Button>
+                <p className="text-sm text-muted-foreground mt-4">100% Free • No Email Required • Instant Results</p>
               </div>
             </div>
           </section>
