@@ -241,7 +241,7 @@ All icons from lucide-react:
 
 ## Amazon Affiliate Integration
 - All 40 laptops include Amazon affiliate links
-- Affiliate tag: `laptopfinder01-20`
+- Affiliate tag: `idealdeals01-20`
 - Links use `rel="noopener noreferrer nofollow"` for SEO best practices
 - "Check on Amazon" CTAs throughout
 
